@@ -16,7 +16,15 @@
 
 </div>
 
-> **立即下载：** 从官方 [GitHub Releases](https://github.com/linqichenggg/CostCue/releases/latest) 获取 CostCue v1.1.4。
+> **立即下载：** 从官方 [GitHub Releases](https://github.com/linqichenggg/CostCue/releases/latest) 获取 CostCue v2.0.0。
+
+## 2.0 新功能
+
+- 续费日历显示每个订阅的下一笔已排定续费。实际支出按付款记录统计，可分币种查看月度和年度图表。
+- 给订阅添加标签即可在侧栏分组。设置中可调整提醒时间或开启登录启动。
+- 自动汇率可选开启，每天下载[欧洲央行公开汇率表](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml)，不发送订阅信息。手动汇率优先，未覆盖币种需手动填写。
+- 自动本地备份可选开启，最多保留七个备份日的未加密 JSON 文件。清空订阅后备份仍保留，可在设置中打开所在文件夹。
+- 导出 CSV 即可获得导入模板。请保留表头，金额用小数点，日期用 YYYY-MM-DD，新记录可留空 ID，已有 ID 会跳过。完整备份请使用 JSON。
 
 ## 为什么需要 CostCue？
 
