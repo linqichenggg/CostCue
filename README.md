@@ -16,7 +16,15 @@ English | [简体中文](README_ZH.md) | [日本語](README_JA.md)
 
 </div>
 
-> **Download:** [CostCue v1.1.4](https://github.com/linqichenggg/CostCue/releases/latest) from the official GitHub Releases page.
+> **Download:** [CostCue v2.0.0](https://github.com/linqichenggg/CostCue/releases/latest) from the official GitHub Releases page.
+
+## What's new in 2.0
+
+- Browse the next scheduled renewal for each subscription on the calendar. Actual Spending charts use recorded payments, grouped by month or year and currency.
+- Add tags to create sidebar groups. Set the reminder time or launch at login in Settings.
+- Optional daily rates use the [European Central Bank](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml) public table. No subscription data is sent. Manual rates override cached rates. Unsupported pairs need a manual rate.
+- Optional local backups keep seven unencrypted daily JSON files. They remain after clearing subscriptions. Use Settings to locate them.
+- Export CSV to get the import template. Keep its header, use a decimal point and YYYY-MM-DD dates. Leave the ID blank for a new record. Existing IDs are skipped. Use JSON for complete backups.
 
 ## Why CostCue?
 

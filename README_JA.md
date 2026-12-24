@@ -16,7 +16,15 @@
 
 </div>
 
-> **ダウンロード：** 公式 [GitHub Releases](https://github.com/linqichenggg/CostCue/releases/latest) から CostCue v1.1.4 を入手できます。
+> **ダウンロード：** 公式 [GitHub Releases](https://github.com/linqichenggg/CostCue/releases/latest) から CostCue v2.0.0 を入手できます。
+
+## 2.0 の新機能
+
+- カレンダーで各契約の次回更新を確認できます。記録した支払いを通貨別に月間・年間グラフで表示します。
+- タグでサイドバーをグループ化できます。設定から通知時刻とログイン時の起動を変更できます。
+- 自動為替レートを有効にすると[欧州中央銀行の公開データ](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml)を毎日取得します。契約情報は送信しません。手動レートが優先され、未対応通貨には手動入力が必要です。
+- 自動バックアップは任意です。暗号化されていない JSON を最大7日分保存し、記録消去後も残ります。設定から保存先を開けます。
+- CSV を書き出してテンプレートに使えます。ヘッダーを保持し、小数点はピリオド、日付は YYYY-MM-DD で指定してください。新規 ID は空欄にでき、既存 ID はスキップします。完全なバックアップには JSON を使用してください。
 
 ## CostCue が必要な理由
 

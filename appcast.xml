@@ -3,48 +3,40 @@
     <channel>
         <title>CostCue</title>
         <item>
-            <title>1.1.4</title>
-            <pubDate>Wed, 29 Jul 2026 22:55:50 +0900</pubDate>
+            <title>2.0.0</title>
+            <pubDate>Thu, 24 Dec 2026 03:05:09 +0000</pubDate>
             <link>https://github.com/linqichenggg/CostCue</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/linqichenggg/CostCue/releases/tag/v1.1.4</sparkle:fullReleaseNotesLink>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
+            <sparkle:fullReleaseNotesLink>https://github.com/linqichenggg/CostCue/releases/tag/v2.0.0</sparkle:fullReleaseNotesLink>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# CostCue 1.1.4
-
-[简体中文](#简体中文) · [English](#english) · [日本語](#日本語)
+            <description sparkle:format="markdown"><![CDATA[# CostCue 2.0.0
 
 ## 简体中文
 
-### 修复窗口与菜单栏行为
-
-- CostCue 窗口打开时恢复标准 macOS 应用菜单，可从左上角进入“设置…”。
-- 关闭最后一个 CostCue 窗口后，程序坞图标自动隐藏，菜单栏续费信息继续运行。
-- 菜单栏面板新增“设置”按钮，即使主窗口已经关闭，也能直接打开设置。
-- 从菜单栏重新打开 CostCue 时，主窗口、程序坞图标和应用菜单会一起恢复。
-- 彻底关闭应用仍使用菜单栏面板中的“退出”。
+- 新增续费日历、按币种的月度与年度实付图表、自定义标签分组和实付与预计金额对照。日历仅显示每项订阅下一笔已排定的续费。
+- 设置中可选择登录启动、提醒时间、欧洲央行汇率和本地自动备份。自动备份为未加密 JSON，保留最近七个备份日，清空记录不会删除已有备份。
+- 支持 CSV 基本信息导入导出，已有 ID 跳过。完整迁移请用 JSON。金额使用小数点，千位可加逗号。
+- 修复金额、月末续费、预约改价通知、试用提示、重复导入和菜单栏行为。关闭菜单栏显示后关闭最后一个窗口将退出。
+- 手动安装请下载 DMG。ZIP 供自动更新使用。升级前建议导出 JSON 备份。
 
 ## English
 
-### Window and Menu Bar Fixes
-
-- The standard macOS app menu is restored while a CostCue window is open, including access to Settings.
-- Closing the last CostCue window hides its Dock icon while renewal information continues running in the menu bar.
-- The menu-bar panel now includes a Settings button that works even after the main window is closed.
-- Reopening CostCue from the menu bar restores the main window, Dock icon, and app menu together.
-- Use Quit in the menu-bar panel to fully terminate the app.
+- Renewal calendar for each next scheduled bill, monthly and yearly payment charts by currency, tag groups and last payment comparison.
+- Optional launch at login, reminder time, ECB rates and local backups. Up to seven daily unencrypted JSON files remain even after clearing records.
+- Basic CSV import and export skips existing IDs. Use JSON for full backups. Use a decimal point and optional thousands commas.
+- Fixes for amounts, month ends, scheduled price changes, trials, duplicate imports and menu bar behavior. Closing the last window quits when the menu bar is disabled.
+- Download the DMG for installation. ZIP is for automatic updates. Export JSON before upgrading.
 
 ## 日本語
 
-### ウインドウとメニューバーの修正
-
-- CostCue のウインドウを開いている間は標準の macOS アプリメニューが表示され、「設定…」を利用できます。
-- 最後の CostCue ウインドウを閉じると Dock アイコンが自動的に消え、更新情報はメニューバーで動作し続けます。
-- メインウインドウを閉じた後でも設定を直接開ける「設定」ボタンを、メニューバーパネルに追加しました。
-- メニューバーから CostCue を開き直すと、メインウインドウ、Dock アイコン、アプリメニューが同時に復元されます。
-- アプリを完全に終了する場合は、メニューバーパネルの「終了」を使用します。
+- 各契約の次回更新カレンダー、通貨別の月間・年間支払いグラフ、タグ別グループ、前回支払額との比較を追加。
+- ログイン時の起動、通知時刻、ECB レート、自動バックアップを設定できます。暗号化されていない JSON を最大7日分保存し、記録消去後も残ります。
+- CSV は基本項目のみで既存 ID はスキップします。完全な移行には JSON を使用してください。小数点はピリオド、桁区切りはカンマです。
+- 金額、月末更新、予約変更の通知、試用期間、重複判定、メニューバーの動作を修正。メニューバーを無効にすると最後のウインドウを閉じた時点で終了します。
+- 手動インストールは DMG、自動更新は ZIP を使用します。更新前に JSON を書き出してください。
 ]]></description>
-            <enclosure url="https://github.com/linqichenggg/CostCue/releases/download/v1.1.4/CostCue-1.1.4-community.zip" length="7166880" type="application/octet-stream" sparkle:edSignature="RX+qh3HSviJLnglBOHEq3LLIoWu3lnNBvV0vHrf6xMnjuESk4q/B2ob3I/2DqPMSEhXNfM0/gtqU6fVj2ywcAg=="/>
+            <enclosure url="https://github.com/linqichenggg/CostCue/releases/download/v2.0.0/CostCue-2.0.0-community.zip" length="7342676" type="application/octet-stream" sparkle:edSignature="dgTBeSmV9mxnW4hwNSZWj9LBIdNEHW44L5c2z0t3K8zUwqLeSz3rdpueuRXIjUucK2CPmJXriSNEYUtcpidJDA=="/>
         </item>
     </channel>
 </rss>
